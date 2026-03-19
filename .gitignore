@@ -1,0 +1,36 @@
+﻿# Data files - DON'T COMMIT THESE!
+data/raw/
+data/processed/
+*.csv
+*.xlsx
+*.xls
+
+# Jupyter files
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+.env
+venv/
+env/
+ENV/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Models (too large)
+models/
+*.pkl
+*.h5
+*.joblib
+
+# Logs
+logs/
+*.log
